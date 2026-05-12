@@ -33,9 +33,9 @@ Diseño infraestructura open-source para condiciones críticas — desde ciudade
 
 Todos los proyectos están protegidos por derechos de autor.  
 **Uso no comercial** permitido con atribución.  
-**Para uso comercial**, contactar a eaguayo@migst.cl
+**Para uso comercial**, contactar a eaguayo@migst.cl, enriqueherbertag@gmail.com
 
-**29 proyectos en GitHub** — **24 con DOI asignado** en Zenodo.
+**33 proyectos en GitHub** — **28 con DOI asignado** en Zenodo.
 
 [![Zenodo](https://img.shields.io/badge/Zenodo-Mackiber%20Labs-1682b4?logo=zenodo)](https://zenodo.org/communities/mackiber-labs/records)
 
